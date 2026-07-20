@@ -1,0 +1,45 @@
+baseURL: https://dd-blog.pages.dev/
+locale: zh-CN
+title: 我的博客
+theme: PaperMod
+enableRobotsTXT: true
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+params:
+  env: production
+  description: 记录技术、思考与生活
+  author: zhao124658915-sys
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  profileMode:
+    enabled: true
+    title: 我的博客
+    subtitle: 记录技术、思考与生活
+    buttons:
+      - name: 文章
+        url: posts
+      - name: 归档
+        url: archives
+
+menu:
+  main:
+    - identifier: posts
+      name: 文章
+      url: /posts/
+      weight: 10
+    - identifier: archives
+      name: 归档
+      url: /archives/
+      weight: 20
+    - identifier: search
+      name: 搜索
+      url: /search/
+      weight: 30
